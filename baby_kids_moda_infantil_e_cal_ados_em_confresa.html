@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baby &amp; Kids | Moda Bebê, Infantil e Calçados em Confresa - MT</title>
+  <meta name="description" content="Baby & Kids - Baby Kids Calçados e Artigos do Vestuário LTDA (CNPJ 09.330.755/0001-29). Há 18 anos vestindo infâncias no Centro de Confresa - MT." />
+
+  <!-- Google Fonts: Quicksand & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFFDF9',
+            blushborder: '#F3E8EE',
+            navy: '#1E293B',
+            slatewarm: '#475569',
+            coral: {
+              DEFAULT: '#E11D48',
+              soft: '#F43F5E',
+              pale: '#FFF1F2',
+            },
+            skyaccent: {
+              DEFAULT: '#0284C7',
+              pale: '#F0F9FF',
+            },
+            mintaccent: {
+              DEFAULT: '#10B981',
+              pale: '#ECFDF5',
+            }
+          },
+          fontFamily: {
+            display: ['"Quicksand"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 14px 36px -12px rgba(30, 41, 59, 0.08)',
+            coral: '0 14px 30px -10px rgba(225, 29, 72, 0.28)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFDF9;
+      color: #1E293B;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .gradient-kids-text {
+      background: linear-gradient(135deg, #E11D48 0%, #F43F5E 48%, #0284C7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-soft-bg {
+      background-image:
+        radial-gradient(circle at 86% 18%, rgba(244, 63, 94, 0.09) 0%, transparent 45%),
+        radial-gradient(circle at 12% 82%, rgba(2, 132, 199, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.05) 0%, transparent 55%),
+        linear-gradient(180deg, #FFFDF9 0%, #FFF8FA 100%);
+    }
+
+    .card-kids-hover {
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card-kids-hover:hover {
+      transform: translateY(-4px);
+      border-color: rgba(244, 63, 94, 0.35);
+      box-shadow: 0 20px 38px -15px rgba(225, 29, 72, 0.14);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-coral-soft selection:text-white">
+
+  <!-- ==================== CABEÇALHO FIXO ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-cream/90 backdrop-blur-md border-b border-blushborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logotipo Vetorial Exclusivo SVG -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-coral-pale via-white to-skyaccent-pale border border-blushborder flex items-center justify-center shadow-sm group-hover:scale-105 transition">
+          <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+            <!-- Estrelinha acolhedora + sapatinho estilizado -->
+            <path d="M16 3.5L17.9 7.8L22.5 8.4L19.1 11.6L20 16.2L16 14L12 16.2L12.9 11.6L9.5 8.4L14.1 7.8L16 3.5Z" fill="#F43F5E" opacity="0.9" />
+            <path d="M7.5 22.5C7.5 19.8 9.6 18 12.4 18H17.2C18.5 18 19.6 18.8 20.1 20L21.4 20.5C23.3 21.1 24.5 22.7 24.5 24.6C24.5 26.2 23.2 27.5 21.6 27.5H10.2C8.7 27.5 7.5 26.3 7.5 24.8V22.5Z" fill="#0284C7" />
+            <path d="M8.5 25.2H23.5" stroke="#FFFDF9" stroke-width="1.6" stroke-linecap="round" />
+            <circle cx="14.5" cy="21.2" r="1.1" fill="#FFFDF9" />
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-xl sm:text-2xl font-bold tracking-tight text-navy leading-none">
+            Baby <span class="text-coral">&amp;</span> Kids
+          </span>
+          <span class="block text-[10px] tracking-[0.22em] text-skyaccent uppercase mt-1 font-bold">
+            Moda &amp; Calçados • Confresa
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slatewarm">
+        <a href="#inicio" class="hover:text-coral transition-colors">Início</a>
+        <a href="#sobre" class="hover:text-coral transition-colors">Sobre a Loja</a>
+        <a href="#colecoes" class="hover:text-coral transition-colors">Coleções &amp; Produtos</a>
+        <a href="#diferenciais" class="hover:text-coral transition-colors">Diferenciais</a>
+        <a href="#contato" class="hover:text-coral transition-colors">Contato &amp; Localização</a>
+      </nav>
+
+      <!-- CTA + Botão Mobile -->
+      <div class="flex items-center gap-3">
+        <button onclick="openConsultModal('Linha Bebê & Enxoval')" class="bg-coral hover:bg-coral-soft text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition shadow-coral cursor-pointer">
+          Consultar Tamanho / Pedir
+        </button>
+        <button id="mobileMenuBtn" aria-label="Abrir Menu" class="md:hidden p-2.5 rounded-xl border border-blushborder bg-white text-navy hover:border-coral/50 transition">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-blushborder px-6 py-5 space-y-2 text-sm shadow-lg">
+      <a href="#inicio" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-navy hover:bg-coral-pale hover:text-coral transition">Início</a>
+      <a href="#sobre" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-navy hover:bg-coral-pale hover:text-coral transition">Sobre a Loja</a>
+      <a href="#colecoes" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-navy hover:bg-coral-pale hover:text-coral transition">Coleções &amp; Produtos</a>
+      <a href="#diferenciais" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-navy hover:bg-coral-pale hover:text-coral transition">Diferenciais</a>
+      <a href="#contato" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-semibold text-navy hover:bg-coral-pale hover:text-coral transition">Contato &amp; Localização</a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ACOLHEDORA ==================== -->
+  <section id="inicio" class="hero-soft-bg pt-32 pb-20 lg:pt-40 lg:pb-28 border-b border-blushborder relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Texto Principal -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-blushborder shadow-sm text-coral text-xs font-bold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-mintaccent animate-pulse"></span>
+            18 Anos Vestindo Infâncias em Confresa - MT
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.13] text-navy">
+            Conforto, estilo e carinho em cada passo — do <span class="gradient-kids-text">recém-nascido ao juvenil.</span>
+          </h1>
+
+          <p class="text-slatewarm text-base sm:text-lg max-w-2xl leading-relaxed">
+            Desde 2008 no Centro de Confresa, a <strong class="text-navy font-semibold">Baby &amp; Kids</strong> acompanha o crescimento dos seus filhos com roupas macias, enxoval completo, calçados anatômicos e acessórios escolhidos com amor para cada fase da infância.
+          </p>
+
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="#colecoes" class="bg-coral hover:bg-coral-soft text-white font-semibold px-7 py-4 rounded-full transition shadow-coral flex items-center gap-2.5">
+              <span>Ver Coleções</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <button onclick="openConsultModal('Moda Infantil & Juvenil')" class="px-7 py-4 rounded-full border border-blushborder bg-white hover:border-skyaccent text-navy font-semibold transition shadow-sm cursor-pointer">
+              Solicitar Atendimento
+            </button>
+          </div>
+
+          <!-- Destaques Rápidos -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-blushborder max-w-xl">
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-coral">Desde 2008</p>
+              <p class="text-xs text-slatewarm mt-0.5">18 anos de confiança local</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-skyaccent">0 a 16 Anos</p>
+              <p class="text-xs text-slatewarm mt-0.5">Enxoval, infantil e juvenil</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-mintaccent">Centro</p>
+              <p class="text-xs text-slatewarm mt-0.5">Rua Jardim América, Confresa</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão Visual da Loja -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-white border border-blushborder p-7 sm:p-9 shadow-soft">
+            <div class="absolute -top-4 -right-4 w-28 h-28 bg-coral-pale rounded-full blur-2xl pointer-events-none"></div>
+
+            <div class="flex flex-col items-center text-center border border-blushborder rounded-2xl p-6 sm:p-7 bg-cream">
+              <!-- Emblema Infantil / Enxoval SVG -->
+              <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-coral-pale via-white to-skyaccent-pale border border-blushborder flex items-center justify-center mb-4 shadow-sm">
+                <svg class="w-12 h-12" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="24" r="21" stroke="#F43F5E" stroke-width="1.5" stroke-dasharray="3 3" />
+                  <path d="M24 10L26.2 14.8L31.4 15.5L27.6 19.1L28.5 24.3L24 21.8L19.5 24.3L20.4 19.1L16.6 15.5L21.8 14.8L24 10Z" fill="#F43F5E" />
+                  <path d="M13 31.5C13 28.5 15.3 26.5 18.4 26.5H24.2C25.7 26.5 27 27.4 27.6 28.8L29.1 29.4C31.3 30.1 32.8 31.9 32.8 34.1C32.8 35.9 31.3 37.3 29.5 37.3H16.1C14.4 37.3 13 35.9 13 34.2V31.5Z" fill="#0284C7" />
+                  <path d="M14.5 34.6H31.3" stroke="#FFFDF9" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <span class="text-[11px] uppercase tracking-[0.24em] text-skyaccent font-bold">Loja Física em Confresa - MT</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-navy mt-1">Baby &amp; Kids</h2>
+              <p class="text-xs text-slatewarm mt-1.5">
+                Rua Jardim América, S/N • Centro • Confresa - MT
+              </p>
+
+              <div class="w-full h-px bg-blushborder my-5"></div>
+
+              <div class="w-full space-y-2.5 text-left text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <span class="text-slatewarm">Segunda a Sexta</span>
+                  <span class="text-navy font-semibold">08:00 às 18:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-slatewarm">Sábado</span>
+                  <span class="text-navy font-semibold">08:00 às 13:00</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-slatewarm">WhatsApp Atendimento</span>
+                  <a href="https://wa.me/5566999990000" target="_blank" rel="noopener noreferrer" class="text-coral hover:text-coral-soft font-bold transition">(66) 99999-0000</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between text-xs text-slatewarm px-1">
+              <span>CNPJ: 09.330.755/0001-29</span>
+              <button onclick="openConsultModal('Linha Bebê & Enxoval')" class="text-skyaccent hover:text-coral font-bold transition cursor-pointer">
+                Consultar Peça &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SEÇÃO SOBRE A BABY & KIDS ==================== -->
+  <section id="sobre" class="py-20 lg:py-24 border-b border-blushborder bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Narrativa Institucional -->
+        <div class="lg:col-span-5 space-y-5 reveal">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-coral">Nossa História desde 2008</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy leading-tight">
+            18 anos acompanhando gerações de famílias no Centro de Confresa.
+          </h2>
+          <p class="text-slatewarm leading-relaxed">
+            Fundada em <strong class="text-navy font-semibold">30 de janeiro de 2008</strong>, a <strong class="text-navy font-semibold">Baby &amp; Kids</strong> (<span class="text-xs font-mono text-navy">BABY KIDS CALCADOS E ARTIGOS DO VESTUARIO LTDA — CNPJ 09.330.755/0001-29</span>) nasceu com o propósito de oferecer moda infantil e calçados de qualidade com atendimento acolhedor para as famílias de <strong class="text-navy font-semibold">Confresa - MT</strong>.
+          </p>
+          <p class="text-slatewarm leading-relaxed">
+            Localizada na <strong class="text-navy font-semibold">Rua Jardim América, S/N — Centro</strong>, nossa loja reúne curadoria cuidadosa em tecidos respiráveis, modelagens confortáveis e calçados anatômicos que respeitam cada etapa do desenvolvimento infantil.
+          </p>
+        </div>
+
+        <!-- 4 Pilares da Loja -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <!-- Pilar 1 -->
+          <div class="bg-cream border border-blushborder rounded-2xl p-6 card-kids-hover">
+            <div class="w-11 h-11 rounded-xl bg-coral-pale text-coral flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-navy mb-2">Linha Bebê &amp; Enxoval</h3>
+            <p class="text-sm text-slatewarm leading-relaxed">
+              Bodies em algodão macio, macacões, mijões, mantas, cueiros e conjuntos especiais de saída de maternidade para receber o bebê com suavidade.
+            </p>
+          </div>
+
+          <!-- Pilar 2 -->
+          <div class="bg-cream border border-blushborder rounded-2xl p-6 card-kids-hover">
+            <div class="w-11 h-11 rounded-xl bg-skyaccent-pale text-skyaccent flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.5 5.2 5.7.8-4.1 4 1 5.7L12 16l-5.1 2.7 1-5.7-4.1-4 5.7-.8L12 3z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-navy mb-2">Moda Infantil &amp; Juvenil</h3>
+            <p class="text-sm text-slatewarm leading-relaxed">
+              Conjuntos leves para brincar no dia a dia, vestidos, camisas polo, bermudas e looks completos para festas e ocasiões especiais até o tamanho juvenil.
+            </p>
+          </div>
+
+          <!-- Pilar 3 -->
+          <div class="bg-cream border border-blushborder rounded-2xl p-6 card-kids-hover">
+            <div class="w-11 h-11 rounded-xl bg-mintaccent-pale text-mintaccent flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-navy mb-2">Calçados Anatômicos &amp; Escolares</h3>
+            <p class="text-sm text-slatewarm leading-relaxed">
+              Sapatinhos de primeiros passos, tênis leves com velcro ou cadarço, sandálias flexíveis, papetes e modelos resistentes para a rotina escolar.
+            </p>
+          </div>
+
+          <!-- Pilar 4 -->
+          <div class="bg-cream border border-blushborder rounded-2xl p-6 card-kids-hover">
+            <div class="w-11 h-11 rounded-xl bg-coral-pale text-coral flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <polyline points="20 12 20 22 4 22 4 12" />
+                <rect x="2" y="7" width="20" height="5" />
+                <line x1="12" y1="22" x2="12" y2="7" />
+                <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-navy mb-2">Presentes &amp; Acessórios</h3>
+            <p class="text-sm text-slatewarm leading-relaxed">
+              Kits presenteáveis para chá de bebê e aniversários, mochilas infantis, lancheiras, laços delicados, bonés, meias e acessórios do dia a dia.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CATÁLOGO FILTRÁVEL DE COLEÇÕES & PRODUTOS ==================== -->
+  <section id="colecoes" class="py-20 lg:py-24 bg-cream border-b border-blushborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-coral">Coleções &amp; Produtos</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy mt-2">
+          Tudo o que os pequenos precisam em um só lugar
+        </h2>
+        <p class="text-slatewarm text-sm sm:text-base mt-3">
+          Filtre por categoria abaixo e clique em <strong class="text-navy">Consultar Disponibilidade</strong> para verificar numerações, cores e reservar na loja.
+        </p>
+
+        <!-- Botões de Filtro -->
+        <div class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-2xl bg-white border border-blushborder shadow-sm">
+          <button data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-coral text-white transition cursor-pointer">
+            Todos
+          </button>
+          <button data-filter="bebe" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slatewarm hover:text-navy transition cursor-pointer">
+            Bebê &amp; Enxoval
+          </button>
+          <button data-filter="infantil" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slatewarm hover:text-navy transition cursor-pointer">
+            Moda Infantil
+          </button>
+          <button data-filter="calcados" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slatewarm hover:text-navy transition cursor-pointer">
+            Calçados
+          </button>
+          <button data-filter="acessorios" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slatewarm hover:text-navy transition cursor-pointer">
+            Acessórios &amp; Presentes
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid de 6 Cartões Detalhados -->
+      <div id="collectionsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Produto 1 -->
+        <article data-category="bebe" class="collection-card reveal bg-white border border-blushborder rounded-3xl p-6 flex flex-col justify-between card-kids-hover relative">
+          <span class="absolute -top-3 right-5 bg-coral text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+            Enxoval Completo
+          </span>
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Bebê &amp; Enxoval</span>
+              <span class="text-xs font-semibold text-skyaccent bg-skyaccent-pale px-2.5 py-1 rounded-full">RN a 24 Meses</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy mt-3">Kit Enxoval &amp; Saída de Maternidade</h3>
+            <p class="text-sm text-slatewarm mt-2 leading-relaxed">
+              Bodies 100% algodão com botões de pressão suaves, macacões hipoalergênicos, mantas em tricô leve e kits coordenados para o conforto térmico do recém-nascido.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-blushborder flex items-center justify-between">
+            <span class="text-xs text-slatewarm font-medium">Toque macio &amp; respirável</span>
+            <button onclick="openConsultModal('Kit Enxoval & Saída de Maternidade')" class="text-xs font-bold text-coral hover:text-coral-soft flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 2 -->
+        <article data-category="infantil" class="collection-card reveal bg-white border border-blushborder rounded-3xl p-6 flex flex-col justify-between card-kids-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-skyaccent font-bold">Moda Infantil</span>
+              <span class="text-xs font-semibold text-mintaccent bg-mintaccent-pale px-2.5 py-1 rounded-full">Tam. 1 a 10 Anos</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy mt-3">Conjuntos Dia a Dia &amp; Passeio</h3>
+            <p class="text-sm text-slatewarm mt-2 leading-relaxed">
+              Camisetas, shorts em moletinho, vestidos estampados e conjuntos coordenados que garantem liberdade de movimento para brincar e passear com muito estilo.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-blushborder flex items-center justify-between">
+            <span class="text-xs text-slatewarm font-medium">Modelagem confortável</span>
+            <button onclick="openConsultModal('Conjuntos Dia a Dia & Passeio')" class="text-xs font-bold text-coral hover:text-coral-soft flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 3 -->
+        <article data-category="calcados" class="collection-card reveal bg-white border border-blushborder rounded-3xl p-6 flex flex-col justify-between card-kids-hover relative">
+          <span class="absolute -top-3 right-5 bg-skyaccent text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+            Muito Procurado
+          </span>
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-skyaccent font-bold">Calçados</span>
+              <span class="text-xs font-semibold text-coral bg-coral-pale px-2.5 py-1 rounded-full">Num. 14 ao 27</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy mt-3">Sapatinhos Primeiros Passos &amp; Sandálias</h3>
+            <p class="text-sm text-slatewarm mt-2 leading-relaxed">
+              Calçados anatômicos com solado antiderrapante flexível, palmilha acolchoada e fechamento prático para dar firmeza e segurança às primeiras descobertas.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-blushborder flex items-center justify-between">
+            <span class="text-xs text-slatewarm font-medium">Segurança e leveza</span>
+            <button onclick="openConsultModal('Sapatinhos Primeiros Passos & Sandálias')" class="text-xs font-bold text-coral hover:text-coral-soft flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 4 -->
+        <article data-category="calcados" class="collection-card reveal bg-white border border-blushborder rounded-3xl p-6 flex flex-col justify-between card-kids-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-skyaccent font-bold">Calçados</span>
+              <span class="text-xs font-semibold text-mintaccent bg-mintaccent-pale px-2.5 py-1 rounded-full">Num. 23 ao 36</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy mt-3">Tênis Infantil &amp; Linha Escolar</h3>
+            <p class="text-sm text-slatewarm mt-2 leading-relaxed">
+              Tênis respiráveis, modelos com luzes, opções neutras para uniforme escolar e calçados duráveis desenvolvidos para acompanhar a energia das crianças.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-blushborder flex items-center justify-between">
+            <span class="text-xs text-slatewarm font-medium">Alta durabilidade</span>
+            <button onclick="openConsultModal('Tênis Infantil & Linha Escolar')" class="text-xs font-bold text-coral hover:text-coral-soft flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 5 -->
+        <article data-category="infantil" class="collection-card reveal bg-white border border-blushborder rounded-3xl p-6 flex flex-col justify-between card-kids-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-coral font-bold">Moda Infantil &amp; Juvenil</span>
+              <span class="text-xs font-semibold text-skyaccent bg-skyaccent-pale px-2.5 py-1 rounded-full">Tam. 8 a 16 Anos</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy mt-3">Moda Juvenil &amp; Ocasiões Especiais</h3>
+            <p class="text-sm text-slatewarm mt-2 leading-relaxed">
+              Peças atuais com caimento impecável para pré-adolescentes e jovens: camisas sociais infantis, vestidos de festa, calças jeans e conjuntos modernos.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-blushborder flex items-center justify-between">
+            <span class="text-xs text-slatewarm font-medium">Estilo para crescer</span>
+            <button onclick="openConsultModal('Moda Juvenil & Ocasiões Especiais')" class="text-xs font-bold text-coral hover:text-coral-soft flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 6 -->
+        <article data-category="acessorios" class="collection-card reveal bg-white border border-blushborder rounded-3xl p-6 flex flex-col justify-between card-kids-hover">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <span class="text-[11px] uppercase tracking-wider text-mintaccent font-bold">Acessórios &amp; Presentes</span>
+              <span class="text-xs font-semibold text-coral bg-coral-pale px-2.5 py-1 rounded-full">Todas as Idades</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-navy mt-3">Kits Presenteáveis, Mochilas &amp; Laços</h3>
+            <p class="text-sm text-slatewarm mt-2 leading-relaxed">
+              Opções encantadoras para presentear sem erro: caixas de presente para bebê, mochilas temáticas, lancheiras térmicas, tiaras, laços e kits de meias.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-blushborder flex items-center justify-between">
+            <span class="text-xs text-slatewarm font-medium">Embalagem especial</span>
+            <button onclick="openConsultModal('Kits Presenteáveis, Mochilas & Laços')" class="text-xs font-bold text-coral hover:text-coral-soft flex items-center gap-1 cursor-pointer">
+              Consultar Disponibilidade <span>&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DIFERENCIAIS / ATENDIMENTO PERSONALIZADO ==================== -->
+  <section id="diferenciais" class="py-20 bg-white border-b border-blushborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+      <div class="rounded-3xl bg-gradient-to-r from-coral-pale via-cream to-skyaccent-pale border border-blushborder p-8 sm:p-12 shadow-soft relative overflow-hidden">
+        <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-skyaccent">Atendimento Personalizado</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy leading-tight">
+              Dúvida na numeração ou procurando o presente ideal? Nós ajudamos você!
+            </h2>
+            <p class="text-slatewarm leading-relaxed text-sm sm:text-base">
+              Nossa equipe em Confresa auxilia na escolha exata do tamanho da roupa ou do calçado, envia fotos das opções disponíveis na loja e deixa seu presente separado e embalado com todo carinho.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+            <button onclick="openConsultModal('Conjuntos Dia a Dia & Passeio')" class="w-full sm:w-auto bg-coral hover:bg-coral-soft text-white font-semibold px-8 py-4 rounded-full transition shadow-coral text-center cursor-pointer">
+              Consultar Peça pelo WhatsApp
+            </button>
+            <a href="https://wa.me/5566999990000" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full border border-blushborder bg-white hover:border-skyaccent text-navy font-semibold text-center transition">
+              Chamar Agora: (66) 99999-0000
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCALIZAÇÃO & CONTATO + FORMULÁRIO ==================== -->
+  <section id="contato" class="py-20 lg:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Cartões de Localização & Contato -->
+        <div class="lg:col-span-5 space-y-6 reveal">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-coral">Visite Nossa Loja</span>
+            <h2 class="font-display text-3xl font-bold text-navy mt-2">Onde Estamos em Confresa - MT</h2>
+            <p class="text-slatewarm text-sm mt-2 leading-relaxed">
+              Venha conhecer nossas coleções pessoalmente no Centro de Confresa ou envie sua solicitação pelo formulário ao lado.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <!-- Endereço Oficial -->
+            <div class="p-5 rounded-2xl bg-white border border-blushborder shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-coral font-bold">Endereço Oficial</p>
+              <p class="text-navy font-bold text-base mt-1">Rua Jardim América, S/N</p>
+              <p class="text-slatewarm mt-0.5">Bairro Centro • Confresa - MT • CEP 78652-000</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Rua+Jardim+America+Centro+Confresa+MT+78652000" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center gap-2 text-xs font-bold text-skyaccent hover:text-coral transition">
+                <span>Abrir rota no Google Maps</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14M5 5v14h14v-7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Telefone / WhatsApp -->
+            <div class="p-5 rounded-2xl bg-white border border-blushborder shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-skyaccent font-bold">Telefone &amp; WhatsApp</p>
+              <p class="text-navy font-bold text-base mt-1">(66) 99999-0000</p>
+              <a href="https://wa.me/5566999990000" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-bold text-mintaccent hover:underline mt-1">
+                Iniciar conversa no WhatsApp &rarr;
+              </a>
+            </div>
+
+            <!-- E-mail -->
+            <div class="p-5 rounded-2xl bg-white border border-blushborder shadow-sm">
+              <p class="text-xs uppercase tracking-wider text-mintaccent font-bold">E-mail de Atendimento</p>
+              <a href="mailto:contato@babyekidsconfresa.com.br" class="text-navy font-semibold mt-1 block hover:text-coral transition break-all">
+                contato@babyekidsconfresa.com.br
+              </a>
+              <p class="text-xs text-slatewarm mt-1">Atendimento de segunda a sexta (08h–18h) e sábado (08h–13h).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulário Interativo de Atendimento -->
+        <div class="lg:col-span-7 reveal">
+          <div class="bg-white border border-blushborder rounded-3xl p-6 sm:p-8 shadow-soft">
+            <h3 class="font-display text-2xl font-bold text-navy">Consultar Disponibilidade &amp; Numeração</h3>
+            <p class="text-sm text-slatewarm mt-1 mb-6">
+              Preencha os dados abaixo para gerar seu protocolo exclusivo (<span class="font-mono font-bold text-coral">BK-XXXX</span>), copiar o resumo ou enviar direto pelo WhatsApp.
+            </p>
+
+            <form id="quickConsultForm" class="space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickName" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1.5">Seu Nome *</label>
+                  <input type="text" id="quickName" required placeholder="Ex: Ana Paula Oliveira" class="w-full px-4 py-3 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral" />
+                </div>
+                <div>
+                  <label for="quickPhone" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1.5">Seu WhatsApp / Telefone *</label>
+                  <input type="tel" id="quickPhone" required placeholder="(66) 99999-8888" class="w-full px-4 py-3 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="quickCategory" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1.5">Linha / Produto *</label>
+                  <select id="quickCategory" class="w-full px-4 py-3 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral">
+                    <option value="Kit Enxoval & Saída de Maternidade">Kit Enxoval &amp; Saída de Maternidade</option>
+                    <option value="Conjuntos Dia a Dia & Passeio">Conjuntos Dia a Dia &amp; Passeio</option>
+                    <option value="Sapatinhos Primeiros Passos & Sandálias">Sapatinhos Primeiros Passos &amp; Sandálias</option>
+                    <option value="Tênis Infantil & Linha Escolar">Tênis Infantil &amp; Linha Escolar</option>
+                    <option value="Moda Juvenil & Ocasiões Especiais">Moda Juvenil &amp; Ocasiões Especiais</option>
+                    <option value="Kits Presenteáveis, Mochilas & Laços">Kits Presenteáveis, Mochilas &amp; Laços</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="quickDetails" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1.5">Idade / Tamanho / Preferência *</label>
+                  <input type="text" id="quickDetails" required placeholder="Ex: Menina 4 anos ou Calçado nº 26" class="w-full px-4 py-3 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral" />
+                </div>
+              </div>
+
+              <div id="quickError" class="hidden p-3.5 rounded-xl bg-coral-pale border border-coral/30 text-coral text-xs font-semibold"></div>
+
+              <button type="submit" class="w-full bg-coral hover:bg-coral-soft text-white font-bold py-3.5 rounded-xl transition shadow-coral cursor-pointer">
+                Gerar Protocolo de Atendimento
+              </button>
+            </form>
+
+            <!-- Resultado com Protocolo Gerado -->
+            <div id="quickResultBox" class="hidden mt-6 p-5 rounded-2xl bg-cream border border-coral/35 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-display text-base font-bold text-navy">Protocolo Gerado com Sucesso</span>
+                <span id="quickProtocolBadge" class="px-3 py-1 rounded-full bg-coral text-white font-mono text-xs font-bold"></span>
+              </div>
+
+              <pre id="quickFormattedSummary" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-navy bg-white p-3.5 rounded-xl border border-blushborder leading-relaxed"></pre>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button type="button" onclick="copyMessageText('quickFormattedSummary', 'quickCopyFeedback')" class="px-4 py-2.5 rounded-xl border border-blushborder bg-white hover:border-skyaccent text-navy text-xs font-bold transition cursor-pointer">
+                    Copiar Mensagem
+                  </button>
+                  <button type="button" onclick="openWhatsAppFromSummary('quickFormattedSummary')" class="px-4 py-2.5 rounded-xl bg-mintaccent hover:opacity-95 text-white text-xs font-bold transition cursor-pointer">
+                    Enviar no WhatsApp
+                  </button>
+                </div>
+                <span id="quickCopyFeedback" class="text-xs text-mintaccent font-bold hidden">Mensagem copiada com sucesso!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RODAPÉ CORPORATIVO COMPLETO ==================== -->
+  <footer class="bg-white border-t border-blushborder py-12 text-xs text-slatewarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-blushborder">
+        <div>
+          <span class="font-display text-xl font-bold text-navy">Baby <span class="text-coral">&amp;</span> Kids</span>
+          <p class="mt-1 text-slatewarm">Moda Bebê, Infantil, Juvenil, Enxoval e Calçados em Confresa - MT desde 2008.</p>
+        </div>
+        <div class="flex flex-wrap gap-6 font-semibold">
+          <a href="#inicio" class="hover:text-coral transition">Início</a>
+          <a href="#sobre" class="hover:text-coral transition">Sobre a Loja</a>
+          <a href="#colecoes" class="hover:text-coral transition">Coleções &amp; Produtos</a>
+          <a href="#diferenciais" class="hover:text-coral transition">Diferenciais</a>
+          <a href="#contato" class="hover:text-coral transition">Contato</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-4 leading-relaxed">
+        <div>
+          <p class="text-navy font-bold">
+            Razão Social: BABY KIDS CALCADOS E ARTIGOS DO VESTUARIO LTDA • Nome Fantasia: Baby &amp; Kids • CNPJ: 09.330.755/0001-29
+          </p>
+          <p>
+            Rua Jardim América, S/N — Centro, Confresa - MT, CEP 78652-000 • Tel/WhatsApp: (66) 99999-0000 • E-mail: contato@babyekidsconfresa.com.br
+          </p>
+        </div>
+        <p class="sm:text-right text-slatewarm">
+          &copy; <span id="currentYear"></span> Baby &amp; Kids. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL DE CONSULTA / RESERVA DE PEÇAS ==================== -->
+  <div id="consultModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/60 backdrop-blur-sm p-4">
+    <div class="bg-white border border-blushborder rounded-3xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl">
+      <button onclick="closeConsultModal()" aria-label="Fechar janela" class="absolute top-4 right-4 text-slatewarm hover:text-navy p-1.5 rounded-xl hover:bg-cream transition cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <span class="text-[11px] uppercase tracking-[0.22em] text-coral font-bold">Consulta &amp; Reserva</span>
+      <h3 class="font-display text-2xl font-bold text-navy mt-1">Baby &amp; Kids Confresa</h3>
+      <p class="text-xs text-slatewarm mt-1 mb-5">Informe o tamanho ou idade desejada para consultar disponibilidade na loja.</p>
+
+      <form id="modalConsultForm" class="space-y-4" novalidate>
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1">Seu Nome *</label>
+          <input type="text" id="modalName" required placeholder="Digite seu nome" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral" />
+        </div>
+
+        <div>
+          <label for="modalPhone" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1">Seu WhatsApp / Telefone *</label>
+          <input type="tel" id="modalPhone" required placeholder="(66) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral" />
+        </div>
+
+        <div>
+          <label for="modalCategory" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1">Coleção / Linha *</label>
+          <select id="modalCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral">
+            <option value="Kit Enxoval & Saída de Maternidade">Kit Enxoval &amp; Saída de Maternidade</option>
+            <option value="Conjuntos Dia a Dia & Passeio">Conjuntos Dia a Dia &amp; Passeio</option>
+            <option value="Sapatinhos Primeiros Passos & Sandálias">Sapatinhos Primeiros Passos &amp; Sandálias</option>
+            <option value="Tênis Infantil & Linha Escolar">Tênis Infantil &amp; Linha Escolar</option>
+            <option value="Moda Juvenil & Ocasiões Especiais">Moda Juvenil &amp; Ocasiões Especiais</option>
+            <option value="Kits Presenteáveis, Mochilas & Laços">Kits Presenteáveis, Mochilas &amp; Laços</option>
+            <option value="Linha Bebê & Enxoval">Linha Bebê &amp; Enxoval</option>
+            <option value="Moda Infantil & Juvenil">Moda Infantil &amp; Juvenil</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalDetails" class="block text-xs uppercase tracking-wider text-slatewarm font-semibold mb-1">Tamanho, Numeração ou Observação *</label>
+          <input type="text" id="modalDetails" required placeholder="Ex: Tamanho 2 anos ou Tênis nº 28" class="w-full px-3.5 py-2.5 rounded-xl bg-cream border border-blushborder text-navy text-sm focus:outline-none focus:border-coral" />
+        </div>
+
+        <div id="modalError" class="hidden p-3 rounded-xl bg-coral-pale border border-coral/30 text-coral text-xs font-semibold"></div>
+
+        <button type="submit" class="w-full bg-coral hover:bg-coral-soft text-white font-bold py-3 rounded-xl transition shadow-coral cursor-pointer">
+          Gerar Protocolo de Consulta
+        </button>
+      </form>
+
+      <!-- Resultado no Modal -->
+      <div id="modalResultBox" class="hidden mt-5 p-4 rounded-2xl bg-cream border border-coral/35 space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-display text-sm font-bold text-navy">Protocolo Confirmado</span>
+          <span id="modalProtocolBadge" class="px-2.5 py-0.5 rounded-full bg-coral text-white font-mono text-xs font-bold"></span>
+        </div>
+        <pre id="modalFormattedSummary" class="whitespace-pre-wrap font-sans text-xs text-navy bg-white p-3 rounded-xl border border-blushborder leading-relaxed"></pre>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="copyMessageText('modalFormattedSummary', 'modalCopyFeedback')" class="px-3.5 py-2 rounded-xl border border-blushborder bg-white hover:border-skyaccent text-navy text-xs font-bold transition cursor-pointer">
+              Copiar Mensagem
+            </button>
+            <button type="button" onclick="openWhatsAppFromSummary('modalFormattedSummary')" class="px-3.5 py-2 rounded-xl bg-mintaccent hover:opacity-95 text-white text-xs font-bold transition cursor-pointer">
+              Enviar no WhatsApp
+            </button>
+          </div>
+          <span id="modalCopyFeedback" class="text-[11px] text-mintaccent font-bold hidden">Copiado!</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS INTERATIVOS ==================== -->
+  <script>
+    // Constante editável de WhatsApp (espaço reservado)
+    const WHATSAPP_NUMBER = '5566999990000';
+
+    // Ano dinâmico no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+      } else {
+        closeMobileMenu();
+      }
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Filtro interativo de coleções
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const collectionCards = document.querySelectorAll('.collection-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-coral', 'text-white', 'font-bold');
+          b.classList.add('text-slatewarm', 'font-semibold');
+        });
+        btn.classList.add('bg-coral', 'text-white', 'font-bold');
+        btn.classList.remove('text-slatewarm', 'font-semibold');
+
+        const filter = btn.getAttribute('data-filter');
+        collectionCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Controle do Modal de Consulta / Reserva
+    const consultModal = document.getElementById('consultModal');
+    const modalCategorySelect = document.getElementById('modalCategory');
+
+    function openConsultModal(categoryName) {
+      if (categoryName && modalCategorySelect) {
+        modalCategorySelect.value = categoryName;
+      }
+      document.getElementById('modalError').classList.add('hidden');
+      document.getElementById('modalResultBox').classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      consultModal.classList.remove('hidden');
+      consultModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeConsultModal() {
+      consultModal.classList.add('hidden');
+      consultModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    consultModal.addEventListener('click', (e) => {
+      if (e.target === consultModal) closeConsultModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !consultModal.classList.contains('hidden')) {
+        closeConsultModal();
+      }
+    });
+
+    // Geração de protocolo exclusivo BK-XXXX
+    function buildConsultProtocol(name, phone, category, details) {
+      const protocol = 'BK-' + Math.floor(1000 + Math.random() * 9000);
+      const summary =
+        `BABY & KIDS - CONFRESA/MT (CNPJ: 09.330.755/0001-29)\n` +
+        `Protocolo de Atendimento: ${protocol}\n` +
+        `Cliente: ${name}\n` +
+        `Contato: ${phone}\n` +
+        `Linha/Coleção: ${category}\n` +
+        `Tamanho/Detalhes: ${details}\n` +
+        `Loja: Rua Jardim América, S/N - Centro, Confresa - MT`;
+
+      return { protocol, summary };
+    }
+
+    // Submissão do formulário da página
+    document.getElementById('quickConsultForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value.trim();
+      const phone = document.getElementById('quickPhone').value.trim();
+      const category = document.getElementById('quickCategory').value;
+      const details = document.getElementById('quickDetails').value.trim();
+      const errorBox = document.getElementById('quickError');
+
+      if (name.length < 2) {
+        errorBox.textContent = 'Por favor, informe seu nome para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+      if (!phone) {
+        errorBox.textContent = 'Informe seu WhatsApp ou telefone para retorno.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+      if (!details) {
+        errorBox.textContent = 'Informe a idade, tamanho ou numeração desejada.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('quickCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildConsultProtocol(name, phone, category, details);
+
+      document.getElementById('quickProtocolBadge').textContent = protocol;
+      document.getElementById('quickFormattedSummary').textContent = summary;
+      document.getElementById('quickResultBox').classList.remove('hidden');
+    });
+
+    // Submissão do formulário do modal
+    document.getElementById('modalConsultForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('modalName').value.trim();
+      const phone = document.getElementById('modalPhone').value.trim();
+      const category = modalCategorySelect.value;
+      const details = document.getElementById('modalDetails').value.trim();
+      const errorBox = document.getElementById('modalError');
+
+      if (name.length < 2 || !phone || !details) {
+        errorBox.textContent = 'Por favor, preencha todos os campos obrigatórios para gerar o protocolo.';
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+      document.getElementById('modalCopyFeedback').classList.add('hidden');
+      const { protocol, summary } = buildConsultProtocol(name, phone, category, details);
+
+      document.getElementById('modalProtocolBadge').textContent = protocol;
+      document.getElementById('modalFormattedSummary').textContent = summary;
+      document.getElementById('modalResultBox').classList.remove('hidden');
+    });
+
+    // Copiar mensagem com 1 clique
+    function copyMessageText(preElementId, feedbackElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const feedback = document.getElementById(feedbackElementId);
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        feedback.classList.remove('hidden');
+      } catch (err) {
+        feedback.textContent = 'Selecione o texto acima para copiar.';
+        feedback.classList.remove('hidden');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Enviar resumo formatado direto no WhatsApp
+    function openWhatsAppFromSummary(preElementId) {
+      const text = document.getElementById(preElementId).textContent;
+      const encoded = encodeURIComponent(`Olá, Baby & Kids! Gostaria de consultar disponibilidade:\n\n${text}`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Animação suave ao rolar a página
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(el => el.classList.add('active'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -25px 0px' });
+
+      reveals.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
